@@ -1,6 +1,8 @@
-# ADEON
-ADEON is a software solution for controlling GSM devices via SMS commands. It consists of two main parts:
-1. ADEON mobile app available on Google Play
-2. Library for embedded development kits (open-source)
+# HOME
 
+<img align="right" src="images\adeon-logo-192x192.png">
 
+Welcome to ADEON Wiki – a software solution for controlling GSM devices via SMS commands.
+
+- **ADEON app users**, please se documentation on this page
+- **Developers**, please se documentation on this page
