@@ -41,9 +41,9 @@ ADEON app uses specific formatting of SMS message when parameter-value type comm
 - N-1th part contains parameter #N name, space, equal sign and space: "parameterNname = "
 - Nth part contains value of parameter #N and semicolon: "valueN;"
 
-| Part #1       | Part #2       | Part #3  | Part #4  | Part #5  | Part #N-1  | Part #N  |
-|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|last 5 chars of md5 hash: |parameter1name = |value1;| parameter2name = |value2;|parameterName = |valueN;|
+| Part #1 | Part #2 | Part #3 | Part #4 | Part #5 | Part #N-1 | Part #N |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|last 5 chars of md5 hash:|parameter1name = |value1;| parameter2name = |value2;|parameterName = |valueN;|
 
 ### Example of created SMS message with two parameter-value commands
 

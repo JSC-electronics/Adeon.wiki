@@ -4,5 +4,5 @@
 
 Welcome to ADEON Wiki – a software solution for controlling GSM devices via SMS commands.
 
-- **ADEON app users**, please se documentation on [this page](ADEON-mobile-app)
-- **Developers**, please se documentation on [this page](ADEON-API-library)
+- **ADEON app users**, please see documentation on [this page](ADEON-mobile-app)
+- **Developers**, please see documentation on [this page](ADEON-API-library)
