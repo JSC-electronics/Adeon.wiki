@@ -4,5 +4,5 @@
 
 ## Table of contents
 
-- Adding/deleting a new GSM device
-- Import/export of the configuration file
+- [Adding/deleting](app-add-delete-GSM-device) a new GSM device
+- [Import/export](app-import-export-config) of the configuration file

@@ -6,7 +6,7 @@
 - Insert device name
 - Insert device location (optional)
 - Insert GSM device phone number.
-- Select message/command type (see [the description](app-command-types.md))
+- Select message/command type (see [the description](app-command-types))
 - Insert command name
 - Insert value/text
 - (optional) Add another command by clicking on small "+" button
