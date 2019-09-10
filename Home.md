@@ -4,4 +4,4 @@ Welcome to ADEON Wiki. Here you will find complete documentation of the Adeon mo
 
 **Adeon app documentation**|  **Embedded library documentation**
 :-------------------------:|:-------------------------:
-[![adeon-app-doc](images\app_users.png)](app-index)  |  [![library-doc](images\lib_users.png)](lib-index)
+[![adeon-app-doc](../images/app_users.png)](app-index)  |  [![library-doc](../images/lib_users.png)](lib-index)
