@@ -6,7 +6,7 @@
 * **[Domovská stránka GH](https://github.com/JSC-electronics/Adeon)**
 * **[Domovská stránka Wiki](https://github.com/JSC-electronics/Adeon/wiki)**
 
-## Návody
+## Aplikace Adeon
 
 * **[Přidání nového GSM zařízení](app-add-GSM-device-cs-CZ)**
 * **[Upravení existujícího GSM zařízení](app-edit-GSM-device-cs-CZ)**
