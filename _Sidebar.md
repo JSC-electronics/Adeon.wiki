@@ -1,7 +1,7 @@
-[![en-GB](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](Home) | [![cz-CZ](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png)](locale\cs-CZ\Home-cs-CZ)
+[![en-GB](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](Home) | [![cz-CZ](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png)](locale/cs-CZ/Home-cs-CZ)
 | --- | --- |
 
-## Obsah
+## Table of contents
 
 * **[GH home page](https://github.com/JSC-electronics/Adeon)**
 * **[Wiki home page](https://github.com/JSC-electronics/Adeon/wiki)**
