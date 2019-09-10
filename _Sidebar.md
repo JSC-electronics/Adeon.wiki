@@ -1,4 +1,4 @@
-[![en-GB](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](Home) | [![cz-CZ](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png)](locale/cs-CZ/Home-cs-CZ)
+[![en-GB](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](Home) | [![cz-CZ](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png)](Home-cs-CZ)
 | --- | --- |
 
 ## Table of contents
