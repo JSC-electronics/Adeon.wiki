@@ -2,7 +2,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/app_index.png">
 
-This is a documentation home page of Adeon mobile app. If you are looking for documentation of embedded C++ library, please visit [this page](lib-index).
+This is a documentation home page of Adeon mobile app. If you are looking for documentation of embedded C++ library, please visit [this page](lib-home).
 
 ## Introduction
 
