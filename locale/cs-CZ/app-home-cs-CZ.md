@@ -1,6 +1,6 @@
 # Domovská stránka mobilní aplikace ADEON
 
-<img align="right" src="..\..\images\adeon-logo-192x192.png">
+<img align="right" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/app_index.png">
 
 ## Úvod
 
