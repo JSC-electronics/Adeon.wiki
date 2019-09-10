@@ -1,0 +1,18 @@
+| [![en-GB](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](..\..\index) | [![cz-CZ](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png)](index-cs-CZ)
+| --- | --- | --- |
+
+## Obsah
+
+* **[Domovská stránka GH](https://github.com/JSC-electronics/Adeon)**
+* **[Domovská stránka Wiki](https://github.com/JSC-electronics/Adeon/wiki)**
+
+## Návody
+
+* **[Přidání nového GSM zařízení](app-add-GSM-device-cs-CZ)**
+* **[Upravení existujícího GSM zařízení](app-edit-GSM-device-cs-CZ)**
+* **[Duplikování existujícího GSM zařízení](app-duplicate-gsm-device-cs-CZ)**
+* **[Odebrání existujícího GSM zařízení](app-delete-GSM-device-cs-CZ)**
+* **[Odebrání všech GSM zařízení](app-delete-all-gsm-devices-cs-CZ)**
+* **[Exportování konfigurace](app-export-config-cs-CZ)**
+* **[Importování konfigurace](app-import-config-cs-CZ)**
+* **[Odstranění reklam](app-ads-delete-cs-CZ)**

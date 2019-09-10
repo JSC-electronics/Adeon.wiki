@@ -1,0 +1,6 @@
+# Duplication of existing GSM device
+
+1. Click on tripple-dot context menu button of the given device
+2. Choose **duplicate** option
+
+```You can use this function in case you want to add more similar GSM devices to the list. We recommend to``` [add one device](app-add-gsm-device) ```with all required commands at first and only then use the duplicate function.```
