@@ -4,4 +4,4 @@ Vítejte v ADEON Wiki. Zde najdete kompletní dokumentaci k mobilní android apl
 
 **Dokumentace aplikace Adeon**|  **Dokumentace vložené knihovny**
 :-------------------------:|:-------------------------:
-[![adeon-app-doc](..\..\images\app_users.png)](app-index-cs-CZ)  |  [![library-doc](..\..\images\lib_users.png)](lib-index-cs-CZ)
+[![adeon-app-doc](../../images/app_users.png)](app-index-cs-CZ)  |  [![library-doc](../../images/lib_users.png)](lib-index-cs-CZ)
