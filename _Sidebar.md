@@ -8,7 +8,7 @@
 
 ## Adeon app
 
-* **[Introduction](app-index)**
+* **[Introduction](app-home)**
 * **[Adding of new GSM device](app-add-gsm-device)**
 * **[Editing of existing GSM device](app-edit-gsm-device)**
 * **[Duplicating of existing GSM device](app-duplicate-gsm-device)**
