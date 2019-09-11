@@ -16,6 +16,8 @@ Aplikace podporuje všechny druhy GSM zařízení, jako např.:
 
 Aplikace je momentálně dostupná pouze pro zařízení s OS android a je k dispozici ke stažení na [Google Play](https://play.google.com/store/apps/details?id=cz.jscelectronics.adeon).
 
+[![Google-Play-badge](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/google-play-badge-small-cs-CZ.png)](https://play.google.com/store/apps/details?id=cz.jscelectronics.adeon)
+
 ## Návod
 
 - [Přidání](app-add-GSM-device-cs-CZ) nového GSM zařízení
