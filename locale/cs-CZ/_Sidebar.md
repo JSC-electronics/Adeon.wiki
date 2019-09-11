@@ -8,6 +8,7 @@
 
 ## Aplikace Adeon
 
+* **[Domovská stránka](app-home-cs-CZ)**
 * **[Přidání nového GSM zařízení](app-add-GSM-device-cs-CZ)**
 * **[Upravení existujícího GSM zařízení](app-edit-GSM-device-cs-CZ)**
 * **[Duplikování existujícího GSM zařízení](app-duplicate-gsm-device-cs-CZ)**
