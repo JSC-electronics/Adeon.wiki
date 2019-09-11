@@ -14,8 +14,8 @@
 * **[Duplicate existing GSM device](app-duplicate-gsm-device)**
 * **[Delete existing GSM device](app-delete-gsm-device)**
 * **[Delete all existing GSM devices](app-delete-all-gsm-devices)**
-* **[App configuration export](app-export-config)**
-* **[App configuration import](app-import-config)**
+* **[Export configuration](app-export-config)**
+* **[Import configuration](app-import-config)**
 * **[Remove ads](app-ads-delete)**
 
 ## C++ library
