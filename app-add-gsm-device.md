@@ -1,4 +1,4 @@
-# Adding of a new GSM device
+# Add new GSM device
 
 - Click on the "+" button in bottom right corner
 - Insert device name
