@@ -1,4 +1,4 @@
-# Configuration export
+# Export configuration
 
 This function can be used for backup of the GSM device list and for easy transference of the list to another mobile phone or tablet.
 
