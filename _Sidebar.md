@@ -9,11 +9,11 @@
 ## Adeon app
 
 * **[Introduction](app-home)**
-* **[Adding of new GSM device](app-add-gsm-device)**
-* **[Editing of existing GSM device](app-edit-gsm-device)**
-* **[Duplicating of existing GSM device](app-duplicate-gsm-device)**
-* **[Deleting of existing GSM device](app-delete-gsm-device)**
-* **[Deleting of all existing GSM devices](app-delete-all-gsm-devices)**
+* **[Add new GSM device](app-add-gsm-device)**
+* **[Edit existing GSM device](app-edit-gsm-device)**
+* **[Duplicate existing GSM device](app-duplicate-gsm-device)**
+* **[Delete existing GSM device](app-delete-gsm-device)**
+* **[Delete all existing GSM devices](app-delete-all-gsm-devices)**
 * **[App configuration export](app-export-config)**
 * **[App configuration import](app-import-config)**
 * **[Remove ads](app-ads-delete)**
