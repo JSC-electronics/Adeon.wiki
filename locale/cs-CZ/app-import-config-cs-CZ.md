@@ -2,18 +2,18 @@
 
 Tato funkce umožňuje jednoduché přesunutí databáze se všemi definovanými (and [exportovanými](app-export-config-cs-CZ)) GSM zařízeními.
 
-Možnost #1
+**Možnost #1:**
 
-1. Klikněte na ikonku tří teček v pravém horním rohu obrazovky
-2. Zvolte možnost **importovat konfiguraci**
+1. Klikněte na tlačítko ![icon-more](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_more.png) v pravém horním rohu obrazovky
+2. Zvolte možnost **Importovat konfiguraci**
 3. Vyberte (dříve exportovaný) konfigurační soubor
 
-Možnost #2
+**Možnost #2:**
 
-1. Klikněte na tlačítko hlavního menu v levém horním rohu obrazovky
-2. Zvolte možnost **importovat**
+1. Klikněte na tlačítko hlavního menu ![icon-menu](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_menu.png) v levém horním rohu obrazovky
+2. Zvolte možnost ![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_import.png) **Importovat**
 3. Vyberte (dříve exportovaný) konfigurační soubor
 
-```Poznámka: Importování přepíše aktuální databázi aplikace.```
+![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Poznámka:** Importování přepíše aktuální databázi aplikace.
 
-```Poznámka: Aby byl exportovaný konfigurační soubor co nejmenší, obrázky zařízení nejsou exportovány ani importovány. Po importu databáze musí uživatel znovu ručně přidat obrázek ke každému zařízení.```
+![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Poznámka:** Aby byl exportovaný konfigurační soubor co nejmenší, obrázky/fotky zařízení přidané uživatelem nejsou exportovány ani importovány. Po importu databáze musí uživatel obrázky/fotky znovu ručně přidat.
