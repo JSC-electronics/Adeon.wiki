@@ -10,4 +10,4 @@
 - (optional) Add another command by clicking on small ![icon-add](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_add.png) button
 - Save device by clicking on "add device" button
 
-![icon-add](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Note:** In case of adding two or more similar GSM devices to the list you can use [duplicate function](app-duplicate-gsm-device).
+![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Note:** In case of adding two or more similar GSM devices to the list you can use [duplicate function](app-duplicate-gsm-device).
