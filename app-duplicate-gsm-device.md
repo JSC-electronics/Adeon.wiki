@@ -1,4 +1,4 @@
-# Duplication of existing GSM device
+# Duplicate existing GSM device
 
 1. Click on ![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_more.png) context menu button of the given device
 2. Choose **duplicate** option
