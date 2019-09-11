@@ -1,7 +1,7 @@
 # Remove ads
 
 1. Click on main menu button ![icon-menu](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_menu.png) in the top left corner of the screen
-2. Choose ![icon-ads](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_advertisement.png) **Remove advertisements** option
+2. Choose ![icon-ads](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_ads.png) **Remove advertisements** option
 3. Pick **No advertisements** option
 4. Choose your payment method and click on **Buy**
 
