@@ -8,7 +8,7 @@
 
 ## Adeon app
 
-* **[Introduction](app-home)**
+* **[Home](app-home)**
 * **[Add new GSM device](app-add-gsm-device)**
 * **[Edit existing GSM device](app-edit-gsm-device)**
 * **[Duplicate existing GSM device](app-duplicate-gsm-device)**
@@ -20,4 +20,4 @@
 
 ## C++ library
 
-* **[Introduction](lib-index)**
+* **[Home](lib-index)**
