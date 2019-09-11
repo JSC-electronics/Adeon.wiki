@@ -18,4 +18,4 @@ This function can be used for backup of the GSM device list and for easy transfe
 4. (optional) Edit name of the configuration file
 5. Click on **save** button
 
-![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Note:** To keep exported configuration file size small, device images are not exported.
+![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Note:** To keep exported configuration file size small, user-added (custom) device images are not exported.
