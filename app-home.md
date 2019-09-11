@@ -17,7 +17,7 @@ The app supports all kind of GSM devices such as:
 - alarms, detectors and pagers
 - cameras, localisation units and other security devices
 
-The app is currently available only for android devices and you can download it here on [Google Play](https://play.google.com/store/apps/details?id=cz.jscelectronics.adeon).
+The app is currently available only for android devices and you can download it on [Google Play](https://play.google.com/store/apps/details?id=cz.jscelectronics.adeon).
 
 [![Google-Play-badge](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/google-play-badge.png)](https://play.google.com/store/apps/details?id=cz.jscelectronics.adeon)
 
