@@ -20,4 +20,4 @@
 
 ## C++ library
 
-* **[Home](lib-index)**
+* **[Home page](lib-index)**
