@@ -9,8 +9,6 @@
    * Název příkazu (více o příkazech [zde](app-command-types-cs-CZ))
    * Hodnota/text příkazu
    * Přesunutí příkazu nahoru/dolů podržením prstu na příkazu a posunutím vybraným směrem
-   * Smazání příkazu přejetím prstem doprava/doleva přes okénko s příkazem
-   * Vložit další příkaz kliknutím na malé tlačítko "+"
 4. Můžete také:
    * Vložit další příkaz kliknutím na malé tlačítko "+"
    * Smazat příkaz přejetím prstem doprava/doleva přes okénko s příkazem
