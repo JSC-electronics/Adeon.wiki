@@ -1,7 +1,7 @@
 # Odstranění reklam
 
 1. Klikněte na tlačítko hlavního menu ![icon-menu](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_menu.png) v levém horním rohu obrazovky
-2. Zvolte možnost ![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_advertisement.png) **Odstranit reklamy**
+2. Zvolte možnost ![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_ads.png) **Odstranit reklamy**
 3. Vyberte položku **Bez reklam**
 4. Zvolte platební metodu a klikněte na tlačítko **Koupit**
 
