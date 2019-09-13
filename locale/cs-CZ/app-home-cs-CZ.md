@@ -18,9 +18,9 @@ Aplikace je momentálně dostupná pouze pro zařízení s OS android a je k dis
 
 [![Google-Play-badge](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/google-play-badge-small-cs-CZ.png)](https://play.google.com/store/apps/details?id=cz.jscelectronics.adeon)
 
-## Popis rozložení
+<img align="right" width="350" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/home_page_cs-CZ.png">
 
-<img align="right" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/home_page.png">
+## Popis rozložení
 
 1. Tlačítko hlavního menu
 2. Tlačítko vedlejšího menu
