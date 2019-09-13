@@ -14,6 +14,7 @@
 * **[Duplikování existujícího GSM zařízení](app-duplicate-gsm-device-cs-CZ)**
 * **[Odebrání existujícího GSM zařízení](app-delete-GSM-device-cs-CZ)**
 * **[Odebrání všech GSM zařízení](app-delete-all-gsm-devices-cs-CZ)**
+* **[Podpora prozvánění](app-drop-call-cs-CZ)**
 * **[Exportování konfigurace](app-export-config-cs-CZ)**
 * **[Importování konfigurace](app-import-config-cs-CZ)**
 * **[Odstranění reklam](app-ads-delete-cs-CZ)**
