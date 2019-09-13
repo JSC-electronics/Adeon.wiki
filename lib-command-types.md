@@ -34,11 +34,11 @@ This type is designed for developers to use with embedded systems (e.g. Arduino,
 
 If the parametric command type is selected, Adeon app uses specific SMS formatting:
 
-| Část | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  |
+| Part | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  |
 |:-----------:|:--------:|:--:|:-----------------:|:---:|:---------:|:-:|:-----------------:|:---:|:---------:|:-:|:-----------------:|:---:|:---------:|---|
-| Obecný tvar | hash md5 | :_ | název parametru 1 | \_=_ | hodnota 1 | ; | název parametru 2 | \_=_ | hodnota 2 | ; | název parametru N | \_=_ | hodnota N | ; |
-| Příklad 1 | 503b2 | :_ | param1 | \_=_ | 125 | ; | param2 | \_=_ | 42 | ; | param176 | \_=_ | 65131 | ; |
-| Příklad 2 | 47c40 | :_ | name1 | \_=_ | 68 | ; | name2 | \_=_ | 7452 | ; |  |  |  | |
+| General form | hash md5 | :_ | parameter name 1 | \_=_ | value 1 | ; | parameter name 2 | \_=_ | value 2 | ; | parameter name N | \_=_ | value N | ; |
+| Example 1 | 503b2 | :_ | param1 | \_=_ | 125 | ; | param2 | \_=_ | 42 | ; | param176 | \_=_ | 65131 | ; |
+| Example 2 | 47c40 | :_ | name1 | \_=_ | 68 | ; | name2 | \_=_ | 7452 | ; |  |  |  | |
 
 ![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Note:** The "\ _" symbol in the table indicates a space.
 
