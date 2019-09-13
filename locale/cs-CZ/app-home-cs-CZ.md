@@ -18,6 +18,16 @@ Aplikace je momentálně dostupná pouze pro zařízení s OS android a je k dis
 
 [![Google-Play-badge](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/google-play-badge-small-cs-CZ.png)](https://play.google.com/store/apps/details?id=cz.jscelectronics.adeon)
 
+## Popis rozložení
+
+<img align="right" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/home_page.png">
+
+1. Tlačítko hlavního menu
+2. Tlačítko vedlejšího menu
+3. Tlačítko kontextové nabídky
+4. Tlačítko GSM zařízení
+5. Tlačítko přidání nového GSM zařízení
+
 ## Návod
 
 - [Přidání](app-add-GSM-device-cs-CZ) nového GSM zařízení

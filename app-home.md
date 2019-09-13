@@ -21,6 +21,16 @@ The app is currently available only for android devices and you can download it 
 
 [![Google-Play-badge](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/google-play-badge-small.png)](https://play.google.com/store/apps/details?id=cz.jscelectronics.adeon)
 
+## Description of layout
+
+<img align="right" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/home_page.png">
+
+1. Main menu button
+2. Secondary menu button
+3. Context menu button
+4. GSM device button
+5. Add new device button
+
 ## App guidelines and how-tos
 
 - [Add](app-add-gsm-device) a new GSM device
