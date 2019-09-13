@@ -7,7 +7,7 @@
    * Název zařízení
    * Umístění zařízení
    * Telefonní číslo GSM zařízení
-   * Název příkazu (více o příkazech [zde](app-command-types-cs-CZ))
+   * Název příkazu (více o příkazech [zde](lib-command-types-cs-CZ))
    * Hodnota/text příkazu
    * Přesunutí příkazu nahoru/dolů podržením prstu na příkazu a posunutím vybraným směrem
 4. Můžete také:
