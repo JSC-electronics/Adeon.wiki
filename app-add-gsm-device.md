@@ -4,7 +4,7 @@
 - Insert device name
 - Insert device location (optional)
 - Insert phone number of the GSM device
-- Select command type ([about](app-command-types) command types)
+- Select command type ([about](lib-command-types) command types)
 - Insert command name
 - Insert value/text
 - (optional) Add another command by clicking on small ![icon-add](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_add.png) button

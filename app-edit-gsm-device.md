@@ -7,7 +7,7 @@
    * Device name
    * Device location
    * Phone number
-   * Names of the commands ([about](app-command-types) command types)
+   * Names of the commands ([about](lib-command-types) command types)
    * Values/plain-text strings of the commands
    * Command order by vertical swipe
 4. You can also:
