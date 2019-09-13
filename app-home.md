@@ -21,7 +21,7 @@ The app is currently available only for android devices and you can download it 
 
 [![Google-Play-badge](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/google-play-badge-small.png)](https://play.google.com/store/apps/details?id=cz.jscelectronics.adeon)
 
-## Description of layout
+## Description of the layout
 
 <img align="right" width="350" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/home_page.png">
 
