@@ -14,6 +14,7 @@
 * **[Duplicate existing GSM device](app-duplicate-gsm-device)**
 * **[Delete existing GSM device](app-delete-gsm-device)**
 * **[Delete all existing GSM devices](app-delete-all-gsm-devices)**
+* **[Drop-call support](app-drop-call)**
 * **[Export configuration](app-export-config)**
 * **[Import configuration](app-import-config)**
 * **[Remove ads](app-ads-delete)**
