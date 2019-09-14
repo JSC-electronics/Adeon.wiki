@@ -21,4 +21,5 @@
 
 ## C++ library
 
-* **[Home page](lib-index)**
+* **[Home page](lib-home)**
+* **[Command types](lib-command-types)**

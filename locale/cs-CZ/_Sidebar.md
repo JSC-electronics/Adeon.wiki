@@ -18,3 +18,8 @@
 * **[Exportování konfigurace](app-export-config-cs-CZ)**
 * **[Importování konfigurace](app-import-config-cs-CZ)**
 * **[Odstranění reklam](app-ads-delete-cs-CZ)**
+
+## C++ knihovna
+
+* **[Domovská stránka](lib-home-cs-CZ)**
+* **[Typy příkazů](lib-command-types-cs-CZ)**

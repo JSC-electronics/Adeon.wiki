@@ -2,6 +2,8 @@
 
 <img align="right" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/app_index.png">
 
+Toto je domovská stránka dokumentace mobilní aplikace Adeon. Pokud hledáte dokumentaci k Adeon C++ knihovně, klikněte [zde](lib-home-cs-CZ).
+
 ## Úvod
 
 Aplikace Adeon umožňuje uživateli vytvořit seznam (databázi) GSM  zařízení s předdefinovanými příkazy. Tyto příkazy mohou být odeslány v podobě SMS zprávy do cílového GSM zařízení, čímž mohou ovlivnit jeho chování, např. zapnout/vypnout relé, otevřít/zavřít bránu nebo (de)aktivovat alarm.
