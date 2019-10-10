@@ -1,5 +1,5 @@
-[![en-GB](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](https://github.com/JSC-electronics/Adeon/wiki/Home) | [![cz-CZ](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png)](https://github.com/JSC-electronics/Adeon/wiki/Home-cs-CZ)
-| --- | --- |
+[![en-GB](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/gb.png)](https://github.com/JSC-electronics/Adeon/wiki/Home) | [![cz-CZ](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/cz.png)](https://github.com/JSC-electronics/Adeon/wiki/Home-cs-CZ) | [![sk-SK](https://raw.githubusercontent.com/hjnilsson/country-flags/master/png100px/sk.png)](https://github.com/JSC-electronics/Adeon/wiki/Home-sk-SK)
+| --- | --- | --- |
 
 ## Obsah
 

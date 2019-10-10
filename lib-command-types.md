@@ -40,7 +40,7 @@ If the parametric command type is selected, Adeon app uses specific SMS formatti
 | Example 1 | 503b2 | :_ | param1 | \_=_ | 125 | ; | param2 | \_=_ | 42 | ; | param176 | \_=_ | 65131 | ; |
 | Example 2 | 47c40 | :_ | name1 | \_=_ | 68 | ; | name2 | \_=_ | 7452 | ; |  |  |  | |
 
-![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Note:** The "\ _" symbol in the table indicates a space.
+![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Note:** The "\_" symbol in the table indicates a space.
 
 - The first part contains the last 5 characters of the md5 hash. Hash is calculated from formatted text from part #2 to part #N (including spaces, semicolons and colons), where part #N contains the last value of the last parameter of the generated text (SMS message). This is followed by a colon and a space.
 - The second part contains the name of the first parameter. This is followed by a space, the "=" symbol and a space.

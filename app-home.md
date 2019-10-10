@@ -38,6 +38,7 @@ The app is currently available only for android devices and you can download it 
 - [Duplicate](app-duplicate-gsm-device) an existing GSM device
 - [Delete](app-delete-gsm-device) an existing GSM device
 - [Delete all](app-delete-all-gsm-devices) an existing GSM devices
+- [Drop-call support](app-drop-call)
 - [Export](app-export-config) the app configuration file
 - [Import](app-import-config) the app configuration file
 - [Remove](app-ads-delete) the advertisement

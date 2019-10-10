@@ -1,6 +1,6 @@
 # Importování konfigurace
 
-Tato funkce umožňuje jednoduché přesunutí databáze se všemi definovanými (and [exportovanými](app-export-config-cs-CZ)) GSM zařízeními.
+Tato funkce umožňuje jednoduché přesunutí databáze se všemi definovanými (a [exportovanými](app-export-config-cs-CZ)) GSM zařízeními.
 
 **Možnost #1:**
 

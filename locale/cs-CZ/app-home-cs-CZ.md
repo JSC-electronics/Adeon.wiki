@@ -6,7 +6,7 @@ Toto je domovská stránka dokumentace mobilní aplikace Adeon. Pokud hledáte d
 
 ## Úvod
 
-Aplikace Adeon umožňuje uživateli vytvořit seznam (databázi) GSM  zařízení s předdefinovanými příkazy. Tyto příkazy mohou být odeslány v podobě SMS zprávy do cílového GSM zařízení, čímž mohou ovlivnit jeho chování, např. zapnout/vypnout relé, otevřít/zavřít bránu nebo (de)aktivovat alarm.
+Aplikace Adeon umožňuje uživateli vytvořit seznam (databázi) GSM zařízení s předdefinovanými příkazy. Tyto příkazy mohou být odeslány v podobě SMS zprávy do cílového GSM zařízení, čímž mohou ovlivnit jeho chování, např. zapnout/vypnout relé, otevřít/zavřít bránu nebo (de)aktivovat alarm.
 
 Aplikace podporuje všechny druhy GSM zařízení, jako např.:
 - relé a klíče
@@ -37,6 +37,7 @@ Aplikace je momentálně dostupná pouze pro zařízení s OS android a je k dis
 - [Duplikování](app-duplicate-gsm-device-cs-CZ) existujícího GSM zařízení
 - [Odebrání](app-delete-GSM-device-cs-CZ) existujícího GSM zařízení
 - [Odebrání všech](app-delete-all-gsm-devices-cs-CZ) GSM zařízení
+- [Podpora prozvánění](app-drop-call-cs-CZ)
 - [Exportování](app-export-config-cs-CZ) konfigurace
 - [Importování](app-import-config-cs-CZ) konfigurace
 - [Odstranění](app-ads-delete-cs-CZ) reklam
