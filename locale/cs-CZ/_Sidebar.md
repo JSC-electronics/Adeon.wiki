@@ -22,4 +22,8 @@
 ## C++ knihovna
 
 * **[Domovská stránka](lib-home-cs-CZ)**
+* **[Začínáme](lib-getting-started-cs-CZ)**
 * **[Typy příkazů](lib-command-types-cs-CZ)**
+* **[Proces zpracování příchozí zprávy](lib-processing-incoming-message-cs-CZ)**
+* Validace příchozí zprávy/hovoru
+* Správa uživatelů a parametrů
