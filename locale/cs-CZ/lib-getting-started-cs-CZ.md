@@ -12,7 +12,7 @@ Knihovna není závislá na použitém GSM modulu, protože příjem SMS zprávy
 
 ## Instalace knihovny
 
-### Aruino IDE  
+### Arduino IDE  
 
 1. Spusťte vývojové prostředí Arduino IDE
 2. Otevřete *Manažér knihoven* (klávesová zkratka *CTRL+SHIFT+I* nebo cesta *Projekt → Přidat knihovnu → Spravovat knihovny*)
