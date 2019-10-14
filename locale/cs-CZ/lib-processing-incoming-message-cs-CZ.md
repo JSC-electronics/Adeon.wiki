@@ -6,4 +6,4 @@ Celý proces je znázorněn ve vývojovém diagramu níže.
 * Modré bloky značí část procesu, které souvisí s validací obsahu SMS zprávy
 * Žluté bloky značí část programu, které souvisí se zpracováním validní SMS zprávy
 
-<img align="left" width="550" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/lib-processing-incoming-message-cs-CZ.svg">
+<img align="left" width="650" src="https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/lib-processing-incoming-message-cs-CZ.svg">
