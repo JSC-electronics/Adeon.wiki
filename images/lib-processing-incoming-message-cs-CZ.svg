@@ -31,7 +31,7 @@
    image-rendering="auto"
    version="1.1"
    id="svg4079"
-   sodipodi:docname="zpracovani_prichozi_zpravy_cs-CZ.svg"
+   sodipodi:docname="lib-processing-incoming-message-cs-CZ.svg"
    inkscape:version="0.92.4 (5da689c313, 2019-01-14)">
   <metadata
      id="metadata4083">
@@ -57,9 +57,9 @@
      inkscape:window-height="1017"
      id="namedview4081"
      showgrid="false"
-     inkscape:zoom="0.77695473"
-     inkscape:cx="-227.47848"
-     inkscape:cy="2247.8061"
+     inkscape:zoom="1.0987799"
+     inkscape:cx="197.7208"
+     inkscape:cy="323.61238"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
@@ -341,26 +341,6 @@
        inkscape:collect="always"
        xlink:href="#linearGradient10"
        id="linearGradient4944"
-       gradientUnits="userSpaceOnUse"
-       x1="475"
-       y1="1800"
-       x2="725"
-       y2="1900"
-       spreadMethod="reflect" />
-    <linearGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient10"
-       id="linearGradient4946"
-       gradientUnits="userSpaceOnUse"
-       x1="475"
-       y1="1800"
-       x2="725"
-       y2="1900"
-       spreadMethod="reflect" />
-    <linearGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient10"
-       id="linearGradient4948"
        gradientUnits="userSpaceOnUse"
        x1="475"
        y1="1800"
@@ -1146,43 +1126,36 @@
        xml:space="preserve"
        x="545.97662">všechny parametry?</text>
   </g>
-  <g
-     style="fill:url(#linearGradient4946);stroke:url(#linearGradient4948);shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
-     id="g3869"
-     transform="translate(-335,-10)">
-    <path
-       inkscape:connector-curvature="0"
-       style="fill:url(#linearGradient4944);stroke:none"
-       id="path3867"
-       clip-path="url(#clipPath2)"
-       d="m 475,1800 h 250 v 100 H 475 Z" />
-  </g>
-  <g
-     style="stroke-linecap:butt;stroke-miterlimit:1.45000005;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
-     id="g3877"
-     transform="translate(-335,-10)"
-     stroke-miterlimit="1.45">
-    <path
-       style="fill:none"
-       inkscape:connector-curvature="0"
-       id="path3871"
-       clip-path="url(#clipPath2)"
-       d="m 475,1800 h 250 v 100 H 475 Z" />
-    <text
-       style="font-family:sans-serif;stroke:none"
-       id="text3873"
-       clip-path="url(#clipPath2)"
-       y="1847.3633"
-       xml:space="preserve"
-       x="535.30078">Zjisti název parametru</text>
-    <text
-       style="font-family:sans-serif;stroke:none"
-       id="text3875"
-       clip-path="url(#clipPath2)"
-       y="1862.0645"
-       xml:space="preserve"
-       x="535.30078">Zjisti hodnotu parametru</text>
-  </g>
+  <path
+     d="m 475,1800 h 250 v 100 H 475 Z"
+     clip-path="url(#clipPath2)"
+     id="path3867"
+     style="fill:url(#linearGradient4944);stroke:none;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     inkscape:connector-curvature="0"
+     transform="translate(-335,-10)" />
+  <path
+     d="m 475,1800 h 250 v 100 H 475 Z"
+     clip-path="url(#clipPath2)"
+     id="path3871"
+     inkscape:connector-curvature="0"
+     style="fill:none;stroke-linecap:butt;stroke-miterlimit:1.45000005;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="translate(-335,-10)" />
+  <text
+     x="535.30078"
+     xml:space="preserve"
+     y="1847.3633"
+     clip-path="url(#clipPath2)"
+     id="text3873"
+     style="font-family:sans-serif;stroke:none;stroke-linecap:butt;stroke-miterlimit:1.45000005;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="translate(-335,-10)">Zjisti název parametru</text>
+  <text
+     x="535.30078"
+     xml:space="preserve"
+     y="1862.0645"
+     clip-path="url(#clipPath2)"
+     id="text3875"
+     style="font-family:sans-serif;stroke:none;stroke-linecap:butt;stroke-miterlimit:1.45000005;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
+     transform="translate(-335,-10)">Zjisti hodnotu parametru</text>
   <g
      style="fill:url(#linearGradient4952);stroke:url(#linearGradient4954);shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
      id="g3881"
@@ -1311,7 +1284,7 @@
      transform="translate(-335,-10)" />
   <g
      id="g7033"
-     transform="translate(-10.332947)">
+     transform="translate(0.33404541)">
     <text
        transform="translate(-335,-10)"
        style="font-family:sans-serif;stroke:none;stroke-linecap:butt;stroke-miterlimit:1.45000005;shape-rendering:geometricPrecision;text-rendering:geometricPrecision"
