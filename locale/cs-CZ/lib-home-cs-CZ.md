@@ -17,5 +17,6 @@ Knihovnu je možné nainstalovat přímo ve vývojovém prostředí [Arduino IDE
 * [Proces zpracování příchozí zprávy](lib-processing-incoming-message-cs-CZ)
 * Validace příchozí zprávy/hovoru
 * Správa uživatelů a parametrů
+* Užitečné rady a tipy
 
 [//]: #  (komentář)
