@@ -8,4 +8,4 @@ How to make a drop-call:
 2. Click on ![drop-call-icon](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_call.png) icon to make a call, your default telephone app will pop-up
 3. Make a call
 
-![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Poznámka:** Some GSM devices drop the call automatically, for some the call has to be dropped by user.
+![icon-info](https://raw.githubusercontent.com/wiki/JSC-electronics/Adeon/images/icon_info.png) **Note:** Some GSM devices drop the call automatically, for some the call has to be dropped by user.
